@@ -34,150 +34,390 @@ endobj
 endobj
 4 0 obj
 <<
-/Length 8793
+/Length 9437
 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
 q
-n 101 784.3898 m 101 802.339 86.44925 816.8898 68.5 816.8898 c 50.55075 816.8898 36 802.339 36 784.3898 c 36 766.4405 50.55075 751.8898 68.5 751.8898 c 86.44925 751.8898 101 766.4405 101 784.3898 c W* n
+n
+101 784.3898 m
+101 802.339 86.44925 816.8898 68.5 816.8898 c
+50.55075 816.8898 36 802.339 36 784.3898 c
+36 766.4405 50.55075 751.8898 68.5 751.8898 c
+86.44925 751.8898 101 766.4405 101 784.3898 c
+W*
+n
 q
 65 0 0 100.5494 36 734.3959 cm
 /FormXob.d756ad02f11e5f2e8d4dc32d21a3e46a Do
 Q
 Q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 123 784.8898 Tm /F2+0 29 Tf 34.8 TL (Uladzislau Piasotski) Tj T* ET
-.572549 .384314 .078431 rg
-BT 1 0 0 1 124 762.8898 Tm /F2+0 14 Tf 16.8 TL (.NET Full Stack Developer) Tj T* ET
-.847059 .866667 .890196 RG
-.65 w
-n 36 737.8898 m 559.2756 737.8898 l S
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 123 784.8898 Tm
+/F2+0 29 Tf
+34.8 TL
+(Uladzislau Piasotski) Tj
+T*
+ET
+0.572549 0.384314 0.078431 rg
+BT
+1 0 0 1 124 762.8898 Tm
+/F2+0 14 Tf
+16.8 TL
+(\056NET Full Stack Developer) Tj
+T*
+ET
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 737.8898 m
+559.2756 737.8898 l
+S
 q
 1 0 0 1 36 712.8898 cm
 q
-.282353 .329412 .388235 rg
-BT 1 0 0 1 0 2 Tm /F2+0 11 Tf 13 TL (PROFILE) Tj T* ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2 Tm
+/F2+0 11 Tf
+13 TL
+(PROFILE) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 651.8898 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 47.75 Tm /F3+0 10.25 Tf 14.5 TL (I\001m a .NET Full Stack Developer with two years of experience designing, building, and supporting web applications.) Tj T* (My day-to-day work includes turning user stories into features, designing scalable .NET back-end services, working) Tj T* (with databases, and building user-facing functionality in Angular and Vue.js. I help ship back-end and front-end) Tj T* (features, support them after release, and look after deployments and cloud environments on Azure and AWS ECS.) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 47.75 Tm
+/F3+0 10.25 Tf
+14.5 TL
+(I\001m a \056NET Full Stack Developer with two years of experience designing\054 building\054 and supporting web applications\056) Tj
+T*
+(My day\055to\055day work includes turning user stories into features\054 designing scalable \056NET back\055end services\054 working) Tj
+T*
+(with databases\054 and building user\055facing functionality in Angular and Vue\056js\056 I help ship back\055end and front\055end) Tj
+T*
+(features\054 support them after release\054 and look after deployments and cloud environments on Azure and AWS ECS\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 603.3898 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 33.25 Tm /F3+0 10.25 Tf 14.5 TL (What I enjoy most is digging into unfamiliar problems, finding the information that matters, and turning it into a) Tj T* (practical solution with the team. Testing, debugging, refactoring, code reviews, and documentation help keep) Tj T* (changes maintainable. User feedback guides what to improve after release.) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 33.25 Tm
+/F3+0 10.25 Tf
+14.5 TL
+(What I enjoy most is digging into unfamiliar problems\054 finding the information that matters\054 and turning it into a) Tj
+T*
+(practical solution with the team\056 Testing\054 debugging\054 refactoring\054 code reviews\054 and documentation help keep) Tj
+T*
+(changes maintainable\056 User feedback guides what to improve after release\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 566.9898 cm
 q
-BT 1 0 0 1 0 15.9 Tm 13.2 TL .109804 .137255 .176471 rg /F2+0 10.5 Tf 13.2 TL (EDUCATION:) Tj /F3+0 9.55 Tf 13.2 TL ( Bachelor\001s Degree in System Software Engineering,) Tj T* (BSUIR \(2020-2024\). GPA 8.1/10.) Tj T* ET
+BT
+1 0 0 1 0 15.9 Tm
+13.2 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 10.5 Tf
+13.2 TL
+(EDUCATION\072) Tj
+/F3+0 9.55 Tf
+13.2 TL
+( Bachelor\001s Degree in System Software Engineering\054) Tj
+T*
+(BSUIR \0502020\0552024\051\056 GPA 8\0561\05710\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 364 566.9898 cm
 q
-BT 1 0 0 1 0 15.9 Tm 13.2 TL .109804 .137255 .176471 rg /F2+0 10.5 Tf 13.2 TL (LANGUAGES:) Tj /F3+0 9.55 Tf 13.2 TL ( Russian \(Native\)) Tj  T* (English) Tj ( ) Tj (\(B2\), German) Tj ( ) Tj (\(A2\)) Tj T* ET
+BT
+1 0 0 1 0 15.9 Tm
+13.2 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 10.5 Tf
+13.2 TL
+(LANGUAGES\072) Tj
+/F3+0 9.55 Tf
+13.2 TL
+( Russian \050Native\051) Tj
+T*
+(English) Tj
+( ) Tj
+(\050B2\051\054 German) Tj
+( ) Tj
+(\050A2\051) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 545.9898 cm
 q
-.282353 .329412 .388235 rg
-BT 1 0 0 1 0 2 Tm /F2+0 11 Tf 13 TL (EXPERTISE) Tj T* ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2 Tm
+/F2+0 11 Tf
+13 TL
+(EXPERTISE) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 530.0898 cm
 q
-BT 1 0 0 1 0 2.9 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Languages:) Tj /F3+0 9 Tf 11.9 TL ( C#, JavaScript, TypeScript) Tj T* ET
+BT
+1 0 0 1 0 2.9 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Languages\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( C\043\054 JavaScript\054 TypeScript) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 504.2898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Back end and APIs:) Tj /F3+0 9 Tf 11.9 TL ( .NET, ASP.NET Core, ASP.NET Web) Tj T* (API, REST APIs, Minimal APIs, MediatR, AutoMapper, LINQ) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Back end and APIs\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( \056NET\054 ASP\056NET Core\054 ASP\056NET Web) Tj
+T*
+(API\054 REST APIs\054 Minimal APIs\054 MediatR\054 AutoMapper\054 LINQ) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 478.4898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Front end:) Tj /F3+0 9 Tf 11.9 TL ( Angular, Vue.js, PrimeVue, Razor, HTML, CSS,) Tj T* (SCSS) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Front end\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( Angular\054 Vue\056js\054 PrimeVue\054 Razor\054 HTML\054 CSS\054) Tj
+T*
+(SCSS) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 452.6898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Databases and ORM:) Tj /F3+0 9 Tf 11.9 TL ( PostgreSQL, MongoDB, Azure Cosmos) Tj T* (DB, Entity Framework, Entity Framework Core) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Databases and ORM\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( PostgreSQL\054 MongoDB\054 Azure Cosmos) Tj
+T*
+(DB\054 Entity Framework\054 Entity Framework Core) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 36 426.8898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Architecture and messaging:) Tj /F3+0 9 Tf 11.9 TL ( Microservices, RabbitMQ,) Tj T* (Apache Kafka) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Architecture and messaging\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( Microservices\054 RabbitMQ\054) Tj
+T*
+(Apache Kafka) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 305.1378 518.1898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Cloud and DevOps:) Tj /F3+0 9 Tf 11.9 TL ( AWS ECS, Azure DevOps, Azure API) Tj T* (Management, Docker, Docker Compose) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Cloud and DevOps\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( AWS ECS\054 Azure DevOps\054 Azure API) Tj
+T*
+(Management\054 Docker\054 Docker Compose) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 305.1378 492.3898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (API tools and testing:) Tj /F3+0 9 Tf 11.9 TL ( OpenAPI, Swagger UI, Scalar,) Tj T* (Postman, xUnit, NUnit, SonarQube) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(API tools and testing\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( OpenAPI\054 Swagger UI\054 Scalar\054) Tj
+T*
+(Postman\054 xUnit\054 NUnit\054 SonarQube) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 305.1378 466.5898 cm
 q
-BT 1 0 0 1 0 14.8 Tm 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (Version control and delivery:) Tj /F3+0 9 Tf 11.9 TL ( Git, GitHub, GitLab, Bitbucket,) Tj T* (Jira, Confluence, Scrum, Kanban) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(Version control and delivery\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( Git\054 GitHub\054 GitLab\054 Bitbucket\054) Tj
+T*
+(Jira\054 Confluence\054 Scrum\054 Kanban) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 305.1378 440.7898 cm
 q
-BT 1 0 0 1 0 14.8 Tm -0.10817 Tw 11.9 TL .109804 .137255 .176471 rg /F2+0 9 Tf 11.9 TL (AI coding agents:) Tj /F3+0 9 Tf 11.9 TL ( GPT Codex and Claude Code \(personal and) Tj T* 0 Tw (corporate use\)) Tj T* ET
+BT
+1 0 0 1 0 14.8 Tm
+-0.10817 Tw
+11.9 TL
+0.109804 0.137255 0.176471 rg
+/F2+0 9 Tf
+11.9 TL
+(AI coding agents\072) Tj
+/F3+0 9 Tf
+11.9 TL
+( GPT Codex and Claude Code \050personal and) Tj
+T*
+0 Tw
+(corporate use\051) Tj
+T*
+ET
 Q
 Q
-.847059 .866667 .890196 RG
-.65 w
-n 36 417.8898 m 559.2756 417.8898 l S
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 417.8898 m
+559.2756 417.8898 l
+S
 q
 1 0 0 1 36 391.8898 cm
 q
-.282353 .329412 .388235 rg
-BT 1 0 0 1 0 2 Tm /F2+0 11 Tf 13 TL (EXPERIENCE) Tj T* ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2 Tm
+/F2+0 11 Tf
+13 TL
+(EXPERIENCE) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 47 376.8898 cm
 q
-.282353 .329412 .388235 rg
-BT 1 0 0 1 0 2.7 Tm /F3+0 9.3 Tf 12 TL (01.2026 - 11.2026) Tj T* ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(01\0562026 \055 11\0562026) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 47 340.8898 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 18.5 Tm /F2+0 12.5 Tf 15.5 TL (MMR Research) Tj T* (Tuesday Module) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 18.5 Tm
+/F2+0 12.5 Tf
+15.5 TL
+(MMR Research) Tj
+T*
+/F2+0 8.7 Tf
+1 0 0 1 0 4.2 Tm
+(Module name under NDA) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 47 311.8898 cm
 q
-.282353 .329412 .388235 rg
-BT 1 0 0 1 0 14.7 Tm /F3+0 9.3 Tf 12 TL (.NET Full Stack) Tj T* (Developer) Tj T* ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 14.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(\056NET Full Stack) Tj
+T*
+(Developer) Tj
+T*
+ET
 Q
 Q
-1 .945098 .792157 rg
+1 0.945098 0.792157 rg
 n
 51 285.8898 m
 120.9557 285.8898 l
@@ -190,80 +430,201 @@ n
 47 287.6786 48.7888 285.8898 51 285.8898 c
 h
 f*
-.572549 .384314 .078431 rg
-BT 1 0 0 1 54 290.7898 Tm /F3+0 8.4 Tf 10.08 TL (Market Research) Tj T* ET
+0.572549 0.384314 0.078431 rg
+BT
+1 0 0 1 54 290.7898 Tm
+/F3+0 8.4 Tf
+10.08 TL
+(Market Research) Tj
+T*
+ET
 q
 1 0 0 1 155 316.3898 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 62.25 Tm /F3+0 10.25 Tf 14.5 TL (Internal MMR Hub module that helps market research teams coordinate projects from) Tj T* (planning through delivery. It supports departmental assignments, project stages, task) Tj T* (deadlines, confirmations, and comments. Teams use filtered worklists, overdue) Tj T* (indicators, and Excel exports to track progress across operations, data processing, and) Tj T* (statistics.) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 62.25 Tm
+/F3+0 10.25 Tf
+14.5 TL
+(Internal MMR Hub module that helps market research teams coordinate projects from) Tj
+T*
+(planning through delivery\056 It supports departmental assignments\054 project stages\054 task) Tj
+T*
+(deadlines\054 confirmations\054 and comments\056 Teams use filtered worklists\054 overdue) Tj
+T*
+(indicators\054 and Excel exports to track progress across operations\054 data processing\054 and) Tj
+T*
+(statistics\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 295.1898 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 3.65 Tm /F2+0 9.55 Tf 13.2 TL (Responsibilities) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Responsibilities) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 248.5898 cm
 q
-BT 1 0 0 1 0 32.35 Tm .109804 .137255 .176471 rg /F3+0 8 Tf 9.6 TL (\002) Tj ET
-.109804 .137255 .176471 rg
-BT 1 0 0 1 11 32.35 Tm /F3+0 10.25 Tf 14.2 TL (Contributed to building the module from the ground up, developing user stories across) Tj T* -0.076466 Tw (the ASP.NET Core back end, PostgreSQL data access, and the Vue.js and Razor front) Tj T* 0 Tw (end.) Tj T* ET
+BT
+1 0 0 1 0 32.35 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 32.35 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Contributed to building the module from the ground up\054 developing user stories across) Tj
+T*
+-0.076466 Tw
+(the ASP\056NET Core back end\054 PostgreSQL data access\054 and the Vue\056js and Razor front) Tj
+T*
+0 Tw
+(end\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 216.1898 cm
 q
-BT 1 0 0 1 0 18.15 Tm .109804 .137255 .176471 rg /F3+0 8 Tf 9.6 TL (\002) Tj ET
-.109804 .137255 .176471 rg
-BT 1 0 0 1 11 18.15 Tm /F3+0 10.25 Tf 14.2 TL (Unified overdue rules across task lists, filters, project counts, and Excel exports.) Tj T* (Extended NUnit coverage and ran a regression suite of 1,500+ tests.) Tj T* ET
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Unified overdue rules across task lists\054 filters\054 project counts\054 and Excel exports\056) Tj
+T*
+(Extended NUnit coverage and ran a regression suite of 1\054500\053 tests\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 169.5898 cm
 q
-BT 1 0 0 1 0 32.35 Tm .109804 .137255 .176471 rg /F3+0 8 Tf 9.6 TL (\002) Tj ET
-.109804 .137255 .176471 rg
-BT 1 0 0 1 11 32.35 Tm /F3+0 10.25 Tf 14.2 TL (Developed the back end and front end of an in-app messenger for research teams,) Tj T* -0.042351 Tw (with mentions, notifications, file and image attachments, and an auto-resizing message) Tj T* 0 Tw (composer.) Tj T* ET
+BT
+1 0 0 1 0 32.35 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 32.35 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Developed the back end and front end of an in\055app messenger for research teams\054) Tj
+T*
+-0.042351 Tw
+(with mentions\054 notifications\054 file and image attachments\054 and an auto\055resizing message) Tj
+T*
+0 Tw
+(composer\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 137.1898 cm
 q
-BT 1 0 0 1 0 18.15 Tm .109804 .137255 .176471 rg /F3+0 8 Tf 9.6 TL (\002) Tj ET
-.109804 .137255 .176471 rg
-BT 1 0 0 1 11 18.15 Tm /F3+0 10.25 Tf 14.2 TL (Supported releases in AWS ECS environments with DevOps. Investigated) Tj T* (post-release issues, coordinated retests with QA, and prepared technical handovers.) Tj T* ET
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Supported releases in AWS ECS environments with DevOps\056 Investigated) Tj
+T*
+(post\055release issues\054 coordinated retests with QA\054 and prepared technical handovers\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 104.7898 cm
 q
-BT 1 0 0 1 0 18.15 Tm .109804 .137255 .176471 rg /F3+0 8 Tf 9.6 TL (\002) Tj ET
-.109804 .137255 .176471 rg
-BT 1 0 0 1 11 18.15 Tm /F3+0 10.25 Tf 14.2 TL (Collaborated with the project team to clarify requirements, agree on edge cases, and) Tj T* (prepare changes for release.) Tj T* ET
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Collaborated with the project team to clarify requirements\054 agree on edge cases\054 and) Tj
+T*
+(prepare changes for release\056) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 84.58976 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 3.65 Tm /F2+0 9.55 Tf 13.2 TL (Technologies and tools) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Technologies and tools) Tj
+T*
+ET
 Q
 Q
 q
 1 0 0 1 155 55.18976 cm
 q
-.109804 .137255 .176471 rg
-BT 1 0 0 1 0 16.85 Tm /F3+0 9.55 Tf 13.2 TL (C#, .NET 10, ASP.NET Core, Entity Framework Core, LINQ, PostgreSQL, JavaScript, Vue.js,) Tj T* (PrimeVue, Razor, SCSS, NUnit, AWS ECS, Bitbucket, Jira, Confluence) Tj T* ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 16.85 Tm
+/F3+0 9.55 Tf
+13.2 TL
+(C\043\054 \056NET 10\054 ASP\056NET Core\054 Entity Framework Core\054 LINQ\054 PostgreSQL\054 JavaScript\054 Vue\056js\054) Tj
+T*
+(PrimeVue\054 Razor\054 SCSS\054 NUnit\054 AWS ECS\054 Bitbucket\054 Jira\054 Confluence) Tj
+T*
+ET
 Q
 Q
-.847059 .866667 .890196 RG
-.7 w
-n 38 384.8898 m 38 55.18976 l S
-.572549 .384314 .078431 rg
+0.847059 0.866667 0.890196 RG
+0.7 w
+n
+38 384.8898 m
+38 55.18976 l
+S
+0.572549 0.384314 0.078431 rg
 n
 40.2 382.8898 m
 40.2 384.1048 39.21503 385.0898 38 385.0898 c
@@ -271,12 +632,20 @@ n
 35.8 381.6747 36.78497 380.6898 38 380.6898 c
 39.21503 380.6898 40.2 381.6747 40.2 382.8898 c
 f*
-.847059 .866667 .890196 RG
-.65 w
-n 36 42 m 559.2756 42 l S
-.282353 .329412 .388235 rg
-BT 1 0 0 1 542.7363 25 Tm /F3+0 8.5 Tf 10.2 TL (1 / 2) Tj T* ET
- 
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 42 m
+559.2756 42 l
+S
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 542.7363 25 Tm
+/F3+0 8.5 Tf
+10.2 TL
+(1 \057 2) Tj
+T*
+ET
 
 endstream
 endobj
@@ -637,11 +1006,620 @@ endobj
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2857
+/Length 9251
 >>
 stream
-Gb!;e=``=W&q9#Ikc1bRR[o^(]T5S'O_;"cbU0br1Cs?aOcY5R8SA+NNp##4!sD1d0$DO;4)nL?O\MR^dHKn3L(N9MB`>2=J6+8rq(dUWK%1(B`(se6(7$Js%th.n'(EduO4"_lo.8!N&6f[3KU,9$6!fe);3V6c>3$Cr"3Hti<Vhj?p#F)Ie:07,O<377,.Wjqm-h1T0<BUXJtaHHdhr!B.MGe!NseZA&sOZ8T;4mYGo8U$@P'2diW`ijYKIYcp.YY@MGuP(RblJIn#:7P(.fRC-29o`s)S#hK<WSXl5.dm;Rl<ZZ`cJ1"LX>g\<f=#BZT'-_fMrAfI'[W&"^8.!$]HsU"MkNG-UuDrUT6uo%/erU\4rjRq3p,jAGh$1AuU/?0TCinUf8OJgc=/,abWrdXrB*9[]Qp/cio9N[$bG_GgDki`Ca!cUDtKBNAZHd')?t.s-q1g=9"1Nmc?N*@VPO?R@4>&,a)!_DKmB4"h$dbCW$LedE_`S)Uc2ep(UCqIu7\1G+RGnZ<'K<+IU-YrhPh=rtr$-<fDA!=%o/4LZZ*<>[0M;0'<b]VP&gU*sVO1@n-YEKukM$8o_l<I!LXm`Dk(jmB_*:S+2Q%j[u8O!G4_.=tf3*1]`ki'R(GK4$<R!lECmr1L8h61A:?#P][5H_s?Oe@fogZZh)dF]fT1M,2,T3k^_QbcT!AK4A4E]W]XBU=_%$2(6t;Nbk\<(YCZ7D7F6[ru3'?Z`[b:!^Y^A]GI6)&5c\'+5T[Dp1)(RN`Jb=eP!kc.R;@<Mcq``.G!GjEN]Of*UC-AfFss?kX]%\W@BB[!Ul92bsG'nf^H@MB+!Z+2QS.%&S[1(]P8;OLNg75E*Q.';?_FM/^jhPDAfbQ*t:\LmQC-ZcSr=.Z;VMerH'`:Cs0d4Q$_@Z[RL]@>4Am'Z$+/bK**i:iJ0nJj*H\KVra7oB#O]s#U1Mafej<spE]'u#MCr_ZUTKp:9K"R6]()^Fd&lfoa3Ahm5aLZ,IBBm4R[p_-$@Bl-IM"8CYj&NZYB3j;o]Z`8bDm;g4f66[dFm\+U$ush[E7T0O>OY`ddV[)LLDMnJMZcYA#4U$ih"D/\&^A#%M:$#s-]C3H0OSkpJ;/5"*+BeM9$VJ_Es<c\I<k`tS_+*n"btVKqNp0>ON)g3mHN$+IYjMr2+4QtnA`Lq^.>W-ntZ\RT@Zb=f?1HPu[,bU?[]Y<T\M%QYK8-ApGLoRrd>O\9&3SX-a\l%sDn*>A+6Nl:fL]C,p<AMqIRqW)%eRTI21.L%Q^MBTP$^&AmY)?";*Q_L:(_G3D]jOWeO:*1d"q),?ncl*_5`I^J%DAunjX`:qP#@<+dq7lZ%8"K#@HS4HTps,[+^/8kK-O(XS`*4R5Vn(H3.X8]t:Yg#n0_cSZ:b%[7J#Zs(f_N15H?!9CBVrLRK@sLr;OI)MqR^>2%U[Y`CIi[bD]5qD_K`1;nJKl!_<=F20<GsRS-/>GHbkF``qC7$@]qKZ(8`m*YdfMd-S1a!:0`:D?=64&?,mnuSNA:WSF-ZG.0"mj,Xh9j\esBsOc-t+L?]c`$TPnMDm"SbCRkG@n.(@qMr(VC_#fpn_B'FE"_jt0GEY,Y-!Fg!FgZ0Dk[L\d](?NVLKI_"`KV-Y&/5NIKrMOl]msnT&b2Q%,O&Q/O9I9$2GK82-U"cb.H$[+\@6u.JVD(VGW2$h,Mj)^IHMp?`!As%0VGiJa=Ia_!b+RE@2d'TM6OD.2iK/3?$W]8bG<@QkG_fJlcn8,*T%t,$Qnn3%eFF72]K;gfD,%bIAC"_mJ93+.t_9%2'b^HFMjjs_*g@)&nj.\K7<X^d;'S6R%>F.&!A:@H^pm=&fHCqT"s]Z6n3k'e]m0tb>4qa^u_@AB_ZL\Lp)F#E=gejoL^o:8^a$XG\)W<$8RB;k0mPeoP%:k:boX=Dl-rH+*l,<bYJdnccealP$*L$@UT+U2oGEIUb-?WREK,GVsd*/Rc2OA4Rj9_jP&R6@=0'U6d._(j54sa(Z[7r*@C26.;cSD>O7BlODRiQp'V7AqaRhH71fnX\0g;5&A0r<1N^/bPJdIJH`Xn]F/U"o=p*Yj8"9H^<N1+dBrggS%;I.4-/2nZ-M#19&e/5dF:3po!*a?K_e*Mm6`>5/!8jnmLW(*-]=<(#*NY5!B6$cuL6$3'^?&In44s'b]pEmjQpt_A270>/XQ^5Lf@+kILM$+D@ep@?,'X,ORZ!u]QGC;3WL2GCli>!7#;Y?8l)^fS`>*WZ#*kX$CT7ZhT[rWVWJKj$;r)>U`D/sP^R"e75R"$q4nS)UN8@uBV'GTG_dKO*+fgW0!cgdBf$D5k'<kDk5@H*Z256FIX9"\1\!lMgr>r4'2,ancb(l,#OElpG9KI>bj!I[IK6/=m435h8E:%@lKk94jIe\@$G"".;epU!Q"X\<GTjh48ObQE\YYS6-%3%*WAY%*:F1O5INK]OY<6lJEL.1T6!+HuJIp$G!ok5PUkjiE<0lGCWel^=-9D),-$:g+?,p(_*$*.J*nId$_r,u0QR+p9P0^UF8:stS.`e>Epem"(g,,n;eo42MelXRDM0`H2t4^gTl^L'=g\Z&3a*^02%2,LO%]c#ca60Gf(;6@L67,PTIM#"[&1p)$%KVD._/EYVm4e]qPmJWZXa0R--`T!O0GrUl#kIomDaF:>5%*g]H:>7D2Cq55NY@_jjF2&%+,78'u0eCj-r6G*pp$#u,PaPKuS(U27PU"tDMqO3<Rn^gi5/KF/O.G^TCdPIhmIXetG%MEZF$4r=f+3)cgrZns.3^?f2M$_p?O.'aHgT$(-CWK1Y!:G7F(Q*5_,MTsbk*HfSL00#j"(BN>87qM#M.oZp_b:='Z'YgMVj)J~>
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 36 789.8898 Tm
+/F2+0 16 Tf
+19.2 TL
+(Uladzislau Piasotski) Tj
+T*
+ET
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 441.4582 790.8898 Tm
+/F3+0 10 Tf
+12 TL
+(\056NET Full Stack Developer) Tj
+T*
+ET
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 776.8898 m
+559.2756 776.8898 l
+S
+q
+1 0 0 1 36 746.8898 cm
+q
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2 Tm
+/F2+0 11 Tf
+13 TL
+(EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47 723.8898 cm
+q
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(05\0562025 \055 12\0562025) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47 703.3898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3 Tm
+/F2+0 12.5 Tf
+15.5 TL
+(NDA) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47 686.3898 cm
+q
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(Back\055end development) Tj
+T*
+ET
+Q
+Q
+1 0.945098 0.792157 rg
+n
+51 660.3898 m
+129.3557 660.3898 l
+131.5669 660.3898 133.3557 662.1786 133.3557 664.3898 c
+133.3557 672.3898 l
+133.3557 674.601 131.5669 676.3898 129.3557 676.3898 c
+51 676.3898 l
+48.7888 676.3898 47 674.601 47 672.3898 c
+47 664.3898 l
+47 662.1786 48.7888 660.3898 51 660.3898 c
+h
+f*
+0.572549 0.384314 0.078431 rg
+BT
+1 0 0 1 54 665.2898 Tm
+/F3+0 8.4 Tf
+10.08 TL
+(Travel \046 Hospitality) Tj
+T*
+ET
+q
+1 0 0 1 155 692.3898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 33.25 Tm
+/F3+0 10.25 Tf
+14.5 TL
+(Cloud\055native travel management platform for travel agencies and tour operators\056 It) Tj
+T*
+(connects customer records\054 itinerary planning\054 partner management\054 access control\054 and) Tj
+T*
+(post\055trip financial reconciliation across a set of microservices\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 671.1898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Responsibilities) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 638.7898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Built \056NET microservice features and REST endpoints for partner management and) Tj
+T*
+(administrative workflows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 606.3898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Contributed to API contracts\054 request and response models\054 and error handling\056) Tj
+T*
+(Refactored existing code to fit the service architecture\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 573.9898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Implemented back\055end business rules and worked with EF Core and PostgreSQL for) Tj
+T*
+(data access\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 541.5898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Evaluated third\055party travel provider APIs and documented integration options for the) Tj
+T*
+(team\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 509.1898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Used Docker Compose for local development and worked with DevOps to support) Tj
+T*
+(Microsoft Azure environments and troubleshoot release issues\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 476.7898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Added unit and integration tests\054 reviewed code\054 and collaborated with business) Tj
+T*
+(analysts and QA on sprint planning\054 refinement\054 and delivery\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 456.5898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Technologies and tools) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 427.1898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 16.85 Tm
+/F3+0 9.55 Tf
+13.2 TL
+(C\043\054 \056NET 10\054 ASP\056NET Web API\054 Minimal APIs\054 Entity Framework Core\054 MediatR\054 PostgreSQL\054) Tj
+T*
+(REST APIs\054 Docker\054 Docker Compose\054 Microsoft Azure\054 GitLab\054 SonarQube\054 Jira\054 Confluence) Tj
+T*
+ET
+Q
+Q
+0.847059 0.866667 0.890196 RG
+0.7 w
+n
+38 731.8898 m
+38 427.1898 l
+S
+0.572549 0.384314 0.078431 rg
+n
+40.2 729.8898 m
+40.2 731.1048 39.21503 732.0898 38 732.0898 c
+36.78497 732.0898 35.8 731.1048 35.8 729.8898 c
+35.8 728.6747 36.78497 727.6898 38 727.6898 c
+39.21503 727.6898 40.2 728.6747 40.2 729.8898 c
+f*
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 410.1898 m
+559.2756 410.1898 l
+S
+q
+1 0 0 1 47 381.1898 cm
+q
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(11\0562024 \055 04\0562025) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47 345.1898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 18.5 Tm
+/F2+0 12.5 Tf
+15.5 TL
+(FastTrack) Tj
+T*
+(Examiner) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47 328.1898 cm
+q
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F3+0 9.3 Tf
+12 TL
+(Back\055end development) Tj
+T*
+ET
+Q
+Q
+1 0.945098 0.792157 rg
+n
+51 302.1898 m
+93.88945 302.1898 l
+96.10065 302.1898 97.88945 303.9786 97.88945 306.1898 c
+97.88945 314.1898 l
+97.88945 316.401 96.10065 318.1898 93.88945 318.1898 c
+51 318.1898 l
+48.7888 318.1898 47 316.401 47 314.1898 c
+47 306.1898 l
+47 303.9786 48.7888 302.1898 51 302.1898 c
+h
+f*
+0.572549 0.384314 0.078431 rg
+BT
+1 0 0 1 54 307.0898 Tm
+/F3+0 8.4 Tf
+10.08 TL
+(Insurance) Tj
+T*
+ET
+q
+1 0 0 1 155 349.6898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 33.25 Tm
+/F3+0 10.25 Tf
+14.5 TL
+(Configurable\054 multi\055tenant SaaS platform for life and disability insurance claims\056 It helps) Tj
+T*
+(examiners review documents\054 assign tasks\054 and track progress through payment and) Tj
+T*
+(beneficiary workflows\056 Tenant\055specific rules govern how forms and claim fields behave\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 328.4898 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Responsibilities) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 296.0898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Implemented ASP\056NET Core REST APIs and contributed to claim management) Tj
+T*
+(workflows covering claim details\054 tasks\054 and statuses\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 263.6898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Worked on tenant\055specific configuration and dynamic business rules for a shared) Tj
+T*
+(claims platform\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 231.2898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Worked with Entity Framework to update the data models and the code that reads and) Tj
+T*
+(saves claim data\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 198.8898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Reproduced\054 investigated\054 and fixed defects in claims workflows and back\055end) Tj
+T*
+(services\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 180.6898 cm
+q
+BT
+1 0 0 1 0 3.95 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 3.95 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Integrated third\055party services for document generation and other claims workflows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 148.2898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Developed tests for business rules\054 API behavior\054 and edge cases\054 and documented) Tj
+T*
+(back\055end features and API behavior\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 115.8898 cm
+q
+BT
+1 0 0 1 0 18.15 Tm
+0.109804 0.137255 0.176471 rg
+/F3+0 8 Tf
+9.6 TL
+(\002) Tj
+ET
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 11 18.15 Tm
+/F3+0 10.25 Tf
+14.2 TL
+(Worked with the team to clarify requirements and contributed to Scrum refinement\054) Tj
+T*
+(planning\054 and delivery\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 95.68976 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 3.65 Tm
+/F2+0 9.55 Tf
+13.2 TL
+(Technologies and tools) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 155 66.28976 cm
+q
+0.109804 0.137255 0.176471 rg
+BT
+1 0 0 1 0 16.85 Tm
+/F3+0 9.55 Tf
+13.2 TL
+(C\043\054 \056NET 8\054 ASP\056NET Core\054 Entity Framework\054 AutoMapper\054 PostgreSQL\054 Azure Cosmos DB\054) Tj
+T*
+(Microservices\054 Docker\054 REST APIs\054 Azure API Management\054 xUnit\054 Git\054 Jira\054 Confluence) Tj
+T*
+ET
+Q
+Q
+0.847059 0.866667 0.890196 RG
+0.7 w
+n
+38 389.1898 m
+38 66.28976 l
+S
+0.572549 0.384314 0.078431 rg
+n
+40.2 387.1898 m
+40.2 388.4048 39.21503 389.3898 38 389.3898 c
+36.78497 389.3898 35.8 388.4048 35.8 387.1898 c
+35.8 385.9747 36.78497 384.9898 38 384.9898 c
+39.21503 384.9898 40.2 385.9747 40.2 387.1898 c
+f*
+0.847059 0.866667 0.890196 RG
+0.65 w
+n
+36 42 m
+559.2756 42 l
+S
+0.282353 0.329412 0.388235 rg
+BT
+1 0 0 1 542.7363 25 Tm
+/F3+0 8.5 Tf
+10.2 TL
+(2 \057 2) Tj
+T*
+ET
+
 endstream
 endobj
 18 0 obj
@@ -664,20 +1642,20 @@ xref
 0000000083 00000 n 
 0000000149 00000 n 
 0000000412 00000 n 
-0000009257 00000 n 
-0000009313 00000 n 
-0000009420 00000 n 
-0000010552 00000 n 
-0000010805 00000 n 
-0000038371 00000 n 
-0000039121 00000 n 
-0000040221 00000 n 
-0000040464 00000 n 
-0000070726 00000 n 
-0000071482 00000 n 
-0000119629 00000 n 
-0000119830 00000 n 
-0000122780 00000 n 
+0000009901 00000 n 
+0000009957 00000 n 
+0000010064 00000 n 
+0000011196 00000 n 
+0000011449 00000 n 
+0000039015 00000 n 
+0000039765 00000 n 
+0000040865 00000 n 
+0000041108 00000 n 
+0000071370 00000 n 
+0000072126 00000 n 
+0000120273 00000 n 
+0000120474 00000 n 
+0000129778 00000 n 
 trailer
 <<
 /Size 19
@@ -686,5 +1664,5 @@ trailer
 /ID [ <cff7dff8cf9cfa5eaf39818a1fe6a4a2> <cff7dff8cf9cfa5eaf39818a1fe6a4a2> ]
 >>
 startxref
-123127
+130125
 %%EOF
