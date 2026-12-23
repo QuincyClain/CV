@@ -34,7 +34,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Length 9437
+/Length 10634
 >>
 stream
 1 0 0 1 0 0 cm
@@ -61,7 +61,7 @@ BT
 1 0 0 1 123 784.8898 Tm
 /F2+0 29 Tf
 34.8 TL
-(Uladzislau Piasotski) Tj
+(Uladzislau\040Piasotski) Tj
 T*
 ET
 0.572549 0.384314 0.078431 rg
@@ -69,7 +69,7 @@ BT
 1 0 0 1 124 762.8898 Tm
 /F2+0 14 Tf
 16.8 TL
-(\056NET Full Stack Developer) Tj
+(\056NET\040Full\040Stack\040Developer) Tj
 T*
 ET
 0.847059 0.866667 0.890196 RG
@@ -99,13 +99,13 @@ BT
 1 0 0 1 0 47.75 Tm
 /F3+0 10.25 Tf
 14.5 TL
-(I\001m a \056NET Full Stack Developer with two years of experience designing\054 building\054 and supporting web applications\056) Tj
+(I\001m\040a\040\056NET\040Full\040Stack\040Developer\040with\040two\040years\040of\040experience\040designing\054\040building\054\040and\040supporting\040web\040applications\056) Tj
 T*
-(My day\055to\055day work includes turning user stories into features\054 designing scalable \056NET back\055end services\054 working) Tj
+(My\040day\055to\055day\040work\040includes\040turning\040user\040stories\040into\040features\054\040designing\040scalable\040\056NET\040back\055end\040services\054\040working) Tj
 T*
-(with databases\054 and building user\055facing functionality in Angular and Vue\056js\056 I help ship back\055end and front\055end) Tj
+(with\040databases\054\040and\040building\040user\055facing\040functionality\040in\040Angular\040and\040Vue\056js\056\040I\040help\040ship\040back\055end\040and\040front\055end) Tj
 T*
-(features\054 support them after release\054 and look after deployments and cloud environments on Azure and AWS ECS\056) Tj
+(features\054\040support\040them\040after\040release\054\040and\040look\040after\040deployments\040and\040cloud\040environments\040on\040Azure\040and\040AWS\040ECS\056) Tj
 T*
 ET
 Q
@@ -118,11 +118,11 @@ BT
 1 0 0 1 0 33.25 Tm
 /F3+0 10.25 Tf
 14.5 TL
-(What I enjoy most is digging into unfamiliar problems\054 finding the information that matters\054 and turning it into a) Tj
+(What\040I\040enjoy\040most\040is\040digging\040into\040unfamiliar\040problems\054\040finding\040the\040information\040that\040matters\054\040and\040turning\040it\040into\040a) Tj
 T*
-(practical solution with the team\056 Testing\054 debugging\054 refactoring\054 code reviews\054 and documentation help keep) Tj
+(practical\040solution\040with\040the\040team\056\040Testing\054\040debugging\054\040refactoring\054\040code\040reviews\054\040and\040documentation\040help\040keep) Tj
 T*
-(changes maintainable\056 User feedback guides what to improve after release\056) Tj
+(changes\040maintainable\056\040User\040feedback\040guides\040what\040to\040improve\040after\040release\056) Tj
 T*
 ET
 Q
@@ -139,9 +139,9 @@ BT
 (EDUCATION\072) Tj
 /F3+0 9.55 Tf
 13.2 TL
-( Bachelor\001s Degree in System Software Engineering\054) Tj
+(\040Bachelor\001s\040Degree\040in\040System\040Software\040Engineering\054) Tj
 T*
-(BSUIR \0502020\0552024\051\056 GPA 8\0561\05710\056) Tj
+(BSUIR\040\0502020\0552024\051\056\040GPA\0408\0561\05710\056) Tj
 T*
 ET
 Q
@@ -158,12 +158,12 @@ BT
 (LANGUAGES\072) Tj
 /F3+0 9.55 Tf
 13.2 TL
-( Russian \050Native\051) Tj
+(\040Russian\040\050Native\051) Tj
 T*
 (English) Tj
-( ) Tj
-(\050B2\051\054 German) Tj
-( ) Tj
+(\040) Tj
+(\050B2\051\054\040German) Tj
+(\040) Tj
 (\050A2\051) Tj
 T*
 ET
@@ -194,7 +194,7 @@ BT
 (Languages\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( C\043\054 JavaScript\054 TypeScript) Tj
+(\040C\043\054\040JavaScript\054\040TypeScript) Tj
 T*
 ET
 Q
@@ -208,12 +208,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Back end and APIs\072) Tj
+(Back\040end\040and\040APIs\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( \056NET\054 ASP\056NET Core\054 ASP\056NET Web) Tj
+(\040\056NET\054\040ASP\056NET\040Core\054\040ASP\056NET\040Web) Tj
 T*
-(API\054 REST APIs\054 Minimal APIs\054 MediatR\054 AutoMapper\054 LINQ) Tj
+(API\054\040REST\040APIs\054\040Minimal\040APIs\054\040MediatR\054\040AutoMapper\054\040LINQ) Tj
 T*
 ET
 Q
@@ -227,10 +227,10 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Front end\072) Tj
+(Front\040end\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( Angular\054 Vue\056js\054 PrimeVue\054 Razor\054 HTML\054 CSS\054) Tj
+(\040Angular\054\040Vue\056js\054\040PrimeVue\054\040Razor\054\040HTML\054\040CSS\054) Tj
 T*
 (SCSS) Tj
 T*
@@ -246,12 +246,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Databases and ORM\072) Tj
+(Databases\040and\040ORM\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( PostgreSQL\054 MongoDB\054 Azure Cosmos) Tj
+(\040PostgreSQL\054\040MongoDB\054\040Azure\040Cosmos) Tj
 T*
-(DB\054 Entity Framework\054 Entity Framework Core) Tj
+(DB\054\040Entity\040Framework\054\040Entity\040Framework\040Core) Tj
 T*
 ET
 Q
@@ -265,12 +265,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Architecture and messaging\072) Tj
+(Architecture\040and\040messaging\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( Microservices\054 RabbitMQ\054) Tj
+(\040Microservices\054\040RabbitMQ\054) Tj
 T*
-(Apache Kafka) Tj
+(Apache\040Kafka) Tj
 T*
 ET
 Q
@@ -284,12 +284,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Cloud and DevOps\072) Tj
+(Cloud\040and\040DevOps\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( AWS ECS\054 Azure DevOps\054 Azure API) Tj
+(\040AWS\040ECS\054\040Azure\040DevOps\054\040Azure\040API) Tj
 T*
-(Management\054 Docker\054 Docker Compose) Tj
+(Management\054\040Docker\054\040Docker\040Compose) Tj
 T*
 ET
 Q
@@ -303,12 +303,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(API tools and testing\072) Tj
+(API\040tools\040and\040testing\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( OpenAPI\054 Swagger UI\054 Scalar\054) Tj
+(\040OpenAPI\054\040Swagger\040UI\054\040Scalar\054) Tj
 T*
-(Postman\054 xUnit\054 NUnit\054 SonarQube) Tj
+(Postman\054\040xUnit\054\040NUnit\054\040SonarQube) Tj
 T*
 ET
 Q
@@ -322,12 +322,12 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(Version control and delivery\072) Tj
+(Version\040control\040and\040delivery\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( Git\054 GitHub\054 GitLab\054 Bitbucket\054) Tj
+(\040Git\054\040GitHub\054\040GitLab\054\040Bitbucket\054) Tj
 T*
-(Jira\054 Confluence\054 Scrum\054 Kanban) Tj
+(Jira\054\040Confluence\054\040Scrum\054\040Kanban) Tj
 T*
 ET
 Q
@@ -342,13 +342,15 @@ BT
 0.109804 0.137255 0.176471 rg
 /F2+0 9 Tf
 11.9 TL
-(AI coding agents\072) Tj
+(AI\040coding\040agents\072) Tj
 /F3+0 9 Tf
 11.9 TL
-( GPT Codex and Claude Code \050personal and) Tj
+(\040Hands\055on\040experience\040with\040OpenAI\040Codex) Tj
 T*
 0 Tw
-(corporate use\051) Tj
+(and\040Claude\040Code\040agents\040in\040corporate\040and\040personal) Tj
+T*
+(development\040workflows\056) Tj
 T*
 ET
 Q
@@ -380,7 +382,7 @@ BT
 1 0 0 1 0 2.7 Tm
 /F3+0 9.3 Tf
 12 TL
-(01\0562026 \055 11\0562026) Tj
+(01\0562026\040\055\04011\0562026) Tj
 T*
 ET
 Q
@@ -393,11 +395,11 @@ BT
 1 0 0 1 0 18.5 Tm
 /F2+0 12.5 Tf
 15.5 TL
-(MMR Research) Tj
+(MMR\040Research) Tj
 T*
 /F2+0 8.7 Tf
 1 0 0 1 0 4.2 Tm
-(Module name under NDA) Tj
+(Module\040name\040under\040NDA) Tj
 T*
 ET
 Q
@@ -410,7 +412,7 @@ BT
 1 0 0 1 0 14.7 Tm
 /F3+0 9.3 Tf
 12 TL
-(\056NET Full Stack) Tj
+(\056NET\040Full\040Stack) Tj
 T*
 (Developer) Tj
 T*
@@ -435,7 +437,7 @@ BT
 1 0 0 1 54 290.7898 Tm
 /F3+0 8.4 Tf
 10.08 TL
-(Market Research) Tj
+(Market\040Research) Tj
 T*
 ET
 q
@@ -446,13 +448,13 @@ BT
 1 0 0 1 0 62.25 Tm
 /F3+0 10.25 Tf
 14.5 TL
-(Internal MMR Hub module that helps market research teams coordinate projects from) Tj
+(Internal\040MMR\040Hub\040module\040that\040helps\040market\040research\040teams\040coordinate\040projects\040from) Tj
 T*
-(planning through delivery\056 It supports departmental assignments\054 project stages\054 task) Tj
+(planning\040through\040delivery\056\040It\040supports\040departmental\040assignments\054\040project\040stages\054\040task) Tj
 T*
-(deadlines\054 confirmations\054 and comments\056 Teams use filtered worklists\054 overdue) Tj
+(deadlines\054\040confirmations\054\040and\040comments\056\040Teams\040use\040filtered\040worklists\054\040overdue) Tj
 T*
-(indicators\054 and Excel exports to track progress across operations\054 data processing\054 and) Tj
+(indicators\054\040and\040Excel\040exports\040to\040track\040progress\040across\040operations\054\040data\040processing\054\040and) Tj
 T*
 (statistics\056) Tj
 T*
@@ -487,10 +489,10 @@ BT
 1 0 0 1 11 32.35 Tm
 /F3+0 10.25 Tf
 14.2 TL
-(Contributed to building the module from the ground up\054 developing user stories across) Tj
+(Contributed\040to\040building\040the\040module\040from\040the\040ground\040up\054\040developing\040user\040stories\040across) Tj
 T*
 -0.076466 Tw
-(the ASP\056NET Core back end\054 PostgreSQL data access\054 and the Vue\056js and Razor front) Tj
+(the\040ASP\056NET\040Core\040back\040end\054\040PostgreSQL\040data\040access\054\040and\040the\040Vue\056js\040and\040Razor\040front) Tj
 T*
 0 Tw
 (end\056) Tj
@@ -513,9 +515,9 @@ BT
 1 0 0 1 11 18.15 Tm
 /F3+0 10.25 Tf
 14.2 TL
-(Unified overdue rules across task lists\054 filters\054 project counts\054 and Excel exports\056) Tj
+(Unified\040overdue\040rules\040across\040task\040lists\054\040filters\054\040project\040counts\054\040and\040Excel\040exports\056) Tj
 T*
-(Extended NUnit coverage and ran a regression suite of 1\054500\053 tests\056) Tj
+(Extended\040NUnit\040coverage\040and\040ran\040a\040regression\040suite\040of\0401\054500\053\040tests\056) Tj
 T*
 ET
 Q
@@ -535,10 +537,10 @@ BT
 1 0 0 1 11 32.35 Tm
 /F3+0 10.25 Tf
 14.2 TL
-(Developed the back end and front end of an in\055app messenger for research teams\054) Tj
+(Developed\040the\040back\040end\040and\040front\040end\040of\040an\040in\055app\040messenger\040for\040research\040teams\054) Tj
 T*
 -0.042351 Tw
-(with mentions\054 notifications\054 file and image attachments\054 and an auto\055resizing message) Tj
+(with\040mentions\054\040notifications\054\040file\040and\040image\040attachments\054\040and\040an\040auto\055resizing\040message) Tj
 T*
 0 Tw
 (composer\056) Tj
@@ -561,9 +563,9 @@ BT
 1 0 0 1 11 18.15 Tm
 /F3+0 10.25 Tf
 14.2 TL
-(Supported releases in AWS ECS environments with DevOps\056 Investigated) Tj
+(Supported\040releases\040in\040AWS\040ECS\040environments\040with\040DevOps\056\040Investigated) Tj
 T*
-(post\055release issues\054 coordinated retests with QA\054 and prepared technical handovers\056) Tj
+(post\055release\040issues\054\040coordinated\040retests\040with\040QA\054\040and\040prepared\040technical\040handovers\056) Tj
 T*
 ET
 Q
@@ -583,9 +585,9 @@ BT
 1 0 0 1 11 18.15 Tm
 /F3+0 10.25 Tf
 14.2 TL
-(Collaborated with the project team to clarify requirements\054 agree on edge cases\054 and) Tj
+(Collaborated\040with\040the\040project\040team\040to\040clarify\040requirements\054\040agree\040on\040edge\040cases\054\040and) Tj
 T*
-(prepare changes for release\056) Tj
+(prepare\040changes\040for\040release\056) Tj
 T*
 ET
 Q
@@ -598,7 +600,7 @@ BT
 1 0 0 1 0 3.65 Tm
 /F2+0 9.55 Tf
 13.2 TL
-(Technologies and tools) Tj
+(Technologies\040and\040tools) Tj
 T*
 ET
 Q
@@ -611,9 +613,9 @@ BT
 1 0 0 1 0 16.85 Tm
 /F3+0 9.55 Tf
 13.2 TL
-(C\043\054 \056NET 10\054 ASP\056NET Core\054 Entity Framework Core\054 LINQ\054 PostgreSQL\054 JavaScript\054 Vue\056js\054) Tj
+(C\043\054\040\056NET\04010\054\040ASP\056NET\040Core\054\040Entity\040Framework\040Core\054\040LINQ\054\040PostgreSQL\054\040JavaScript\054\040Vue\056js\054) Tj
 T*
-(PrimeVue\054 Razor\054 SCSS\054 NUnit\054 AWS ECS\054 Bitbucket\054 Jira\054 Confluence) Tj
+(PrimeVue\054\040Razor\054\040SCSS\054\040NUnit\054\040AWS\040ECS\054\040Bitbucket\054\040Jira\054\040Confluence) Tj
 T*
 ET
 Q
@@ -643,7 +645,7 @@ BT
 1 0 0 1 542.7363 25 Tm
 /F3+0 8.5 Tf
 10.2 TL
-(1 \057 2) Tj
+(1\040\057\0402) Tj
 T*
 ET
 
@@ -1624,14 +1626,14 @@ endstream
 endobj
 18 0 obj
 <<
-/Author (Uladzislau Piasotski)
+/Author (Uladzislau\040Piasotski)
 /CreationDate (D\07220261124173511\05303\04700\047)
 /Creator (anonymous)
 /Keywords ()
 /ModDate (D\07220261124173511\05303\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Producer (ReportLab\040PDF\040Library\040\055\040\050opensource\051)
 /Subject (unspecified)
-/Title (Uladzislau Piasotski \174 \056NET Full Stack Developer)
+/Title (Uladzislau\040Piasotski\040\174\040\056NET\040Full\040Stack\040Developer)
 /Trapped /False
 >>
 endobj
@@ -1642,27 +1644,26 @@ xref
 0000000083 00000 n 
 0000000149 00000 n 
 0000000412 00000 n 
-0000009901 00000 n 
-0000009957 00000 n 
-0000010064 00000 n 
-0000011196 00000 n 
-0000011449 00000 n 
-0000039015 00000 n 
-0000039765 00000 n 
-0000040865 00000 n 
-0000041108 00000 n 
-0000071370 00000 n 
-0000072126 00000 n 
-0000120273 00000 n 
-0000120474 00000 n 
-0000129778 00000 n 
+0000011099 00000 n 
+0000011155 00000 n 
+0000011262 00000 n 
+0000012394 00000 n 
+0000012647 00000 n 
+0000040213 00000 n 
+0000040963 00000 n 
+0000042063 00000 n 
+0000042306 00000 n 
+0000072568 00000 n 
+0000073324 00000 n 
+0000121471 00000 n 
+0000121672 00000 n 
+0000130976 00000 n 
 trailer
 <<
 /Size 19
 /Root 1 0 R
 /Info 18 0 R
-/ID [ <cff7dff8cf9cfa5eaf39818a1fe6a4a2> <cff7dff8cf9cfa5eaf39818a1fe6a4a2> ]
 >>
 startxref
-130125
+131356
 %%EOF
